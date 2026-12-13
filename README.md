@@ -123,3 +123,4 @@ Shelve stashes uncommitted changes into a temporary patch so you can switch task
 TortoiseHg is an independent open source project; Mercurial and Windows are trademarks of their respective owners. This page is not affiliated with or endorsed by the Mercurial project or Microsoft. Feature names and dialog labels reflect the current TortoiseHg release.
 
 <!-- m:835929b28f -->
+
